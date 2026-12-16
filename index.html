@@ -2,22 +2,23 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Midnight Vending Machine</title>
-  <style>
-    body { font-family: 'Georgia', serif; max-width: 600px; margin: 60px auto; padding: 20px; background: #1a1a2e; color: #eaeaea; line-height: 1.6; }
-    h1 { color: #e94560; }
-    a { display: block; margin: 15px 0; padding: 12px; background: #16213e; color: #00fff5; text-decoration: none; border: 1px solid #0f3460; border-radius: 5px; }
-    a:hover { background: #0f3460; }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>The Midnight Vending Machine</h1>
-  <p>It is 2:14 AM. You are alone in the office breakroom, desperate for a snack. The usual vending machine is gone. In its place stands a humming, obsidian monolith with a glowing neon slot and three unlabeled buttons.</p>
-  <p>You dig into your pocket and find a single, warm quarter. What do you do?</p>
-  
-  <a href="red_button.html">1. Insert the quarter and press the glowing RED button.</a>
-  <a href="blue_button.html">2. Insert the quarter and press the pulsing BLUE button.</a>
-  <a href="kick_machine.html">3. Keep your quarter and give the machine a solid kick.</a>
+  <div class="card">
+    <span class="badge">Chapter 01 • 2:14 AM</span>
+    <h1>The Midnight Vending Machine</h1>
+    <p>You are alone in the office breakroom, desperate for a snack. The usual vending machine is gone. In its place stands a humming, obsidian monolith with a glowing neon slot and three unlabeled buttons.</p>
+    <p>You dig into your pocket and find a single, warm quarter. What do you do?</p>
+    
+    <div class="choices">
+      <a class="choice" href="red_button.html">Insert the quarter and press the glowing RED button</a>
+      <a class="choice" href="blue_button.html">Insert the quarter and press the pulsing BLUE button</a>
+      <a class="choice" href="kick_machine.html">Keep your quarter and kick the machine</a>
+    </div>
+  </div>
 </body>
 </html>
 
